@@ -1,0 +1,126 @@
+.eval-bar {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  gap: 12px;
+}
+
+.eval-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.eval-label {
+  font-size: 12px;
+  color: #666;
+}
+
+.eval-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.eval-value.positive {
+  color: #d32f2f;
+}
+
+.eval-value.negative {
+  color: #1a1a1a;
+}
+
+.eval-bar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: linear-gradient(180deg, #e3f2fd 0%, #fff 50%, #ffebee 100%);
+  border-radius: 8px;
+  min-height: 180px;
+  position: relative;
+}
+
+.eval-bar-label {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.eval-bar-label-red {
+  color: #d32f2f;
+}
+
+.eval-bar-label-black {
+  color: #1a1a1a;
+}
+
+.eval-bar-track {
+  flex: 1;
+  width: 24px;
+  background: linear-gradient(to top, #dc2626 0%, #ffffff 50%, #000000 100%);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.eval-bar-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.2);
+  transition: height 0.3s ease;
+}
+
+.thinking-indicator {
+  margin-left: 4px;
+}
+
+.search-info {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  font-size: 11px;
+  color: #666;
+}
+
+.dark .eval-bar {
+  background: linear-gradient(145deg, #2d2d2d, #1a1a1a);
+}
+
+.dark .eval-label {
+  color: #999;
+}
+
+.dark .eval-value {
+  color: #fff;
+}
+
+.dark .eval-value.negative {
+  color: #fff;
+}
+
+.dark .eval-bar-container {
+  background: linear-gradient(180deg, #1a3a5c 0%, #2d2d2d 50%, #3d1a1a 100%);
+}
+
+.dark .eval-bar-label-red {
+  color: #ef5350;
+}
+
+.dark .eval-bar-label-black {
+  color: #fff;
+}
+
+.dark .search-info {
+  color: #999;
+}

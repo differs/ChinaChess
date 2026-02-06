@@ -1,0 +1,207 @@
+/* 完整难度选择器 */
+.difficulty-selector-full {
+  padding: 20px;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.selector-title {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+}
+
+.difficulty-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.difficulty-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.difficulty-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--difficulty-color);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.difficulty-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.difficulty-card.active {
+  border-color: var(--difficulty-color);
+  background: linear-gradient(180deg, rgba(var(--difficulty-color), 0.05) 0%, white 30%);
+}
+
+.difficulty-card.active::before {
+  opacity: 1;
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.card-icon {
+  font-size: 32px;
+}
+
+.card-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.difficulty-card.active .card-label {
+  color: var(--difficulty-color);
+}
+
+.card-description {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.card-depth {
+  font-size: 11px;
+  color: #aaa;
+  background: #f5f5f5;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.card-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  background: var(--difficulty-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* 紧凑难度选择器 */
+.difficulty-selector-compact {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.difficulty-btn-compact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 60px;
+}
+
+.difficulty-btn-compact:hover {
+  border-color: var(--difficulty-color);
+  background: rgba(var(--difficulty-color), 0.05);
+}
+
+.difficulty-btn-compact.active {
+  border-color: var(--difficulty-color);
+  background: rgba(var(--difficulty-color), 0.1);
+  box-shadow: 0 0 10px rgba(var(--difficulty-color), 0.3);
+}
+
+.difficulty-btn-compact .btn-icon {
+  font-size: 18px;
+}
+
+.difficulty-btn-compact .btn-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #666;
+}
+
+.difficulty-btn-compact.active .btn-label {
+  color: var(--difficulty-color);
+}
+
+/* 难度徽章 */
+.difficulty-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  background: rgba(var(--difficulty-color), 0.1);
+  color: var(--difficulty-color);
+}
+
+/* 深色模式 */
+.dark .difficulty-selector-full {
+  background: linear-gradient(145deg, #2d2d2d, #1a1a1a);
+}
+
+.dark .selector-title {
+  color: #fff;
+}
+
+.dark .difficulty-card {
+  background: #3d3d3d;
+  border-color: #555;
+}
+
+.dark .card-label {
+  color: #fff;
+}
+
+.dark .difficulty-btn-compact {
+  background: #3d3d3d;
+  border-color: #555;
+  color: #ccc;
+}
+
+.dark .card-description {
+  color: #888;
+}
+
+.dark .card-depth {
+  background: #2d2d2d;
+  color: #888;
+}

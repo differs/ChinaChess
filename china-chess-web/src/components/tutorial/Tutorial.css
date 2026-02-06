@@ -1,0 +1,265 @@
+/* Tutorial Overlay */
+.tutorial-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: fadeIn 0.3s ease;
+}
+
+.tutorial-overlay.fade-out {
+  animation: fadeOut 0.2s ease forwards;
+}
+
+/* Tutorial Modal */
+.tutorial-modal {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  max-width: 36rem;
+  width: 100%;
+  margin: 1rem;
+  overflow: hidden;
+  animation: slideUp 0.3s ease;
+}
+
+.tutorial-modal-dark {
+  background: #1f2937;
+}
+
+/* Tutorial Header */
+.tutorial-header {
+  background: linear-gradient(to right, #dc2626, #b91c1c);
+  padding: 1.5rem;
+  color: white;
+}
+
+.tutorial-header h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.tutorial-header .subtitle {
+  opacity: 0.9;
+  margin-top: 0.5rem;
+}
+
+/* Tutorial Content */
+.tutorial-content {
+  padding: 1.5rem;
+}
+
+.tutorial-step {
+  display: none;
+}
+
+.tutorial-step.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+.tutorial-step .step-number {
+  display: inline-block;
+  background: #fef2f2;
+  color: #dc2626;
+  border-radius: 9999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.tutorial-step h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 0.75rem 0;
+}
+
+.tutorial-step p {
+  color: #4b5563;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tutorial-step .tip {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #fffbeb;
+  border-left: 4px solid #fbbf24;
+  border-radius: 0.25rem;
+}
+
+.tutorial-step .tip-icon {
+  font-size: 1.25rem;
+  margin-right: 0.5rem;
+}
+
+.tutorial-step .tip-text {
+  font-size: 0.875rem;
+  color: #92400e;
+}
+
+/* Tutorial Preview */
+.tutorial-preview {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #f3f4f6;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.tutorial-preview .preview-title {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.tutorial-preview .preview-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tutorial-preview .preview-icon {
+  font-size: 2.5rem;
+}
+
+.tutorial-preview .preview-text {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+/* Tutorial Footer */
+.tutorial-footer {
+  padding: 1rem 1.5rem;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tutorial-footer .steps-indicator {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tutorial-footer .step-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: #d1d5db;
+  transition: all 0.2s;
+}
+
+.tutorial-footer .step-dot.active {
+  background: #dc2626;
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+.tutorial-footer .step-dot.completed {
+  background: #22c55e;
+}
+
+.tutorial-footer .btn-group {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.tutorial-footer .btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.tutorial-footer .btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.tutorial-footer .btn-secondary:hover {
+  background: #d1d5db;
+}
+
+.tutorial-footer .btn-primary {
+  background: #dc2626;
+  color: white;
+}
+
+.tutorial-footer .btn-primary:hover {
+  background: #b91c1c;
+}
+
+.tutorial-footer .btn-skip {
+  color: #6b7280;
+  background: transparent;
+}
+
+.tutorial-footer .btn-skip:hover {
+  color: #374151;
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .tutorial-modal {
+    background: #1f2937;
+  }
+
+  .tutorial-step h3 {
+    color: #f9fafb;
+  }
+
+  .tutorial-step p {
+    color: #d1d5db;
+  }
+
+  .tutorial-preview {
+    background: #374151;
+    border-color: #4b5563;
+  }
+
+  .tutorial-preview .preview-text {
+    color: #e5e7eb;
+  }
+
+  .tutorial-footer {
+    background: #111827;
+    border-color: #374151;
+  }
+}

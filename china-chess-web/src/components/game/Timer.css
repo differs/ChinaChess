@@ -1,0 +1,206 @@
+.timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.timer-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  transition: all 0.3s ease;
+  min-width: 100px;
+}
+
+.timer-item.active {
+  background: linear-gradient(145deg, #e3f2fd, #bbdefb);
+  box-shadow: 0 0 15px rgba(33, 150, 243, 0.3);
+}
+
+.timer-item.urgent {
+  animation: pulse-red 0.5s ease-in-out infinite;
+}
+
+.timer-item.timeout {
+  background: linear-gradient(145deg, #ffcdd2, #ef9a9a);
+  animation: shake 0.5s ease-in-out;
+}
+
+.timer-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.timer-display {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  letter-spacing: 2px;
+}
+
+.timer-item.active .timer-display {
+  color: #1976D2;
+}
+
+.timer-item.timeout .timer-display {
+  color: #d32f2f;
+}
+
+.timer-warning {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 24px;
+  height: 24px;
+  background: #f44336;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  animation: blink 0.5s ease-in-out infinite;
+}
+
+.timer-separator {
+  font-size: 32px;
+  font-weight: bold;
+  color: #999;
+}
+
+.timer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.timer-message {
+  background: white;
+  padding: 24px 48px;
+  border-radius: 16px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #d32f2f;
+  animation: scale-in 0.3s ease-out;
+}
+
+/* 快速计时按钮 */
+.quick-timer-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.quick-timer-btn {
+  padding: 8px 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  color: #666;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quick-timer-btn:hover {
+  border-color: #1976D2;
+  color: #1976D2;
+  background: #e3f2fd;
+}
+
+/* 动画 */
+@keyframes pulse-red {
+  0%, 100% {
+    background: linear-gradient(145deg, #ffcdd2, #ef9a9a);
+  }
+  50% {
+    background: linear-gradient(145deg, #ef5350, #e53935);
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 深色模式 */
+.dark .timer {
+  background: linear-gradient(145deg, #2d2d2d, #1a1a1a);
+}
+
+.dark .timer-item {
+  background: #3d3d3d;
+}
+
+.dark .timer-item.active {
+  background: linear-gradient(145deg, #1a3a5c, #0d2137);
+}
+
+.dark .timer-display {
+  color: #fff;
+}
+
+.dark .timer-label {
+  color: #999;
+}
+
+.dark .timer-message {
+  background: #2d2d2d;
+  color: #ef5350;
+}
+
+.dark .quick-timer-btn {
+  background: #3d3d3d;
+  border-color: #555;
+  color: #ccc;
+}
+
+.dark .quick-timer-btn:hover {
+  border-color: #64b5f6;
+  color: #64b5f6;
+  background: #1a3a5c;
+}

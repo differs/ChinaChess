@@ -1,0 +1,82 @@
+# ===========================================
+# China Chess - .gitignore
+# ===========================================
+
+# ---------------- Rust ----------------
+target/
+Cargo.lock
+*.pdb
+*.dSYM/
+
+# ---------------- Frontend ----------------
+china-chess-web/node_modules/
+china-chess-web/dist/
+china-chess-web/build/
+china-chess-web/.vite/
+china-chess-web/*.local
+
+# ---------------- IDE & Editor ----------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ---------------- OS Files ----------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ---------------- Logs & Cache ----------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log.*
+.ruff_cache/
+.cache/
+.temp/
+.tmp/
+
+# ---------------- Test Results ----------------
+test-results/
+playwright-report/
+coverage/
+.nyc_output/
+
+# ---------------- Build Outputs ----------------
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.lib
+*.obj
+*.o
+
+# ---------------- Miscellaneous ----------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+.env
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+
+# ---------------- Temporary Files ----------------
+*~
+.cproject
+.project
+.settings/
+.makefile

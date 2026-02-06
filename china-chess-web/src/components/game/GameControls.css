@@ -1,0 +1,185 @@
+.game-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.controls-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.control-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 70px;
+  font-family: inherit;
+}
+
+.control-btn:hover {
+  transform: translateY(-2px);
+}
+
+.control-btn:active {
+  transform: translateY(0);
+}
+
+.btn-icon {
+  font-size: 20px;
+}
+
+.btn-text {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.btn-new {
+  background: linear-gradient(145deg, #4CAF50, #45a049);
+  color: white;
+  box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+}
+
+.btn-new:hover {
+  box-shadow: 0 6px 15px rgba(76, 175, 80, 0.4);
+}
+
+.btn-undo {
+  background: linear-gradient(145deg, #2196F3, #1976D2);
+  color: white;
+  box-shadow: 0 4px 10px rgba(33, 150, 243, 0.3);
+}
+
+.btn-undo:hover {
+  box-shadow: 0 6px 15px rgba(33, 150, 243, 0.4);
+}
+
+.btn-ai {
+  background: linear-gradient(145deg, #9C27B0, #7B1FA2);
+  color: white;
+  box-shadow: 0 4px 10px rgba(156, 39, 176, 0.3);
+}
+
+.btn-ai:hover {
+  box-shadow: 0 6px 15px rgba(156, 39, 176, 0.4);
+}
+
+.btn-difficulty {
+  background: linear-gradient(145deg, #607D8B, #546E7A);
+  color: white;
+  box-shadow: 0 4px 10px rgba(96, 125, 139, 0.3);
+}
+
+.btn-difficulty:hover {
+  box-shadow: 0 6px 15px rgba(96, 125, 139, 0.4);
+}
+
+.btn-draw {
+  background: linear-gradient(145deg, #FF9800, #F57C00);
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 152, 0, 0.3);
+}
+
+.btn-draw:hover {
+  box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4);
+}
+
+.btn-resign {
+  background: linear-gradient(145deg, #f44336, #d32f2f);
+  color: white;
+  box-shadow: 0 4px 10px rgba(244, 67, 54, 0.3);
+}
+
+.btn-resign:hover {
+  box-shadow: 0 6px 15px rgba(244, 67, 54, 0.4);
+}
+
+/* 难度选择菜单 */
+.difficulty-selector {
+  position: relative;
+}
+
+.difficulty-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 8px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  overflow: hidden;
+  min-width: 180px;
+}
+
+.difficulty-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.difficulty-option:hover {
+  background-color: #f5f5f5;
+}
+
+.difficulty-option.active {
+  background-color: #e3f2fd;
+}
+
+.option-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.option-desc {
+  font-size: 11px;
+  color: #888;
+}
+
+/* 深色模式 */
+.dark .game-controls {
+  background: linear-gradient(145deg, #2d2d2d, #1a1a1a);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dark .difficulty-option:hover {
+  background-color: #3d3d3d;
+}
+
+.dark .difficulty-option.active {
+  background-color: #1a3a5c;
+}
+
+.dark .option-label {
+  color: #fff;
+}
+
+.dark .option-desc {
+  color: #aaa;
+}
+
+.dark .difficulty-menu {
+  background: #2d2d2d;
+}

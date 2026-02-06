@@ -1,0 +1,64 @@
+.board {
+  position: relative;
+  background-color: #333;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.board-inner {
+  position: relative;
+}
+
+.board-square-wrapper {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coordinate {
+  position: absolute;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  color: #666;
+  user-select: none;
+  z-index: 10;
+}
+
+.coordinate-left {
+  left: 2px;
+  top: 0;
+  width: 16px;
+  text-align: center;
+}
+
+.coordinate-bottom {
+  bottom: 2px;
+  text-align: center;
+}
+
+.coordinate.red-side {
+  color: #c41e3a;
+}
+
+.coordinate.black-side {
+  color: #1a1a1a;
+}
+
+/* 经典棋盘主题 */
+.board-classic .square.light {
+  background-color: #F0D9B5;
+}
+
+.board-classic .square.dark {
+  background-color: #B58863;
+}
+
+.board-dark .square.light {
+  background-color: #769656;
+}
+
+.board-dark .square.dark {
+  background-color: #EEEED2;
+}
