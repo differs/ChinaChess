@@ -8,8 +8,11 @@ Cargo.lock
 *.pdb
 *.dSYM/
 
-# ---------------- Frontend ----------------
+# ---------------- Dependencies ----------------
+node_modules/
 china-chess-web/node_modules/
+
+# ---------------- Frontend ----------------
 china-chess-web/dist/
 china-chess-web/build/
 china-chess-web/.vite/
